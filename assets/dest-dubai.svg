@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustração abstrata de Dubai">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3c24"/><stop offset="1" stop-color="#e4c27f"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#sky)"/><circle cx="302" cy="72" r="34" fill="#fff3d6" opacity=".82"/><path d="M0 245h400v55H0z" fill="#0a1428" opacity=".35"/><path d="M140 230l28-130 38-55 25 55 28 130zM168 100h63M182 72h38" fill="none" stroke="#f4f1ea" stroke-width="7"/><path d="M205 45V25" stroke="#e6cb92" stroke-width="4"/>
+</svg>
