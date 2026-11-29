@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustração abstrata de Lisboa">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#193a62"/><stop offset="1" stop-color="#d09b55"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#sky)"/><circle cx="302" cy="72" r="34" fill="#fff3d6" opacity=".82"/><path d="M0 245h400v55H0z" fill="#0a1428" opacity=".35"/><path d="M104 220V142h72v78M99 142h82M112 142l28-42 28 42M116 170h48M116 195h48" stroke="#f4f1ea" stroke-width="7" fill="none"/><circle cx="122" cy="220" r="10" fill="#0a1428"/><circle cx="158" cy="220" r="10" fill="#0a1428"/>
+</svg>

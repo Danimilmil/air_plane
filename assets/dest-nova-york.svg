@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustração abstrata de Nova York">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c3557"/><stop offset="1" stop-color="#87a4c7"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#sky)"/><circle cx="302" cy="72" r="34" fill="#fff3d6" opacity=".82"/><path d="M0 245h400v55H0z" fill="#0a1428" opacity=".35"/><path d="M55 230V150h35v80M100 230V95h42v135M150 230V125h38v105M197 230V65h48v165M254 230V120h42v110M305 230V145h38v85" fill="#0a1428"/><path d="M220 45v20M210 55h20" stroke="#e6cb92" stroke-width="4"/>
+</svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustração abstrata de Tóquio">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#192d5a"/><stop offset="1" stop-color="#d15d78"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#sky)"/><circle cx="302" cy="72" r="34" fill="#fff3d6" opacity=".82"/><path d="M0 245h400v55H0z" fill="#0a1428" opacity=".35"/><path d="M105 92h190M90 112h220M120 112v120M280 112v120M137 112v48h126v-48" stroke="#ef6b78" stroke-width="12" fill="none"/><circle cx="220" cy="75" r="28" fill="#e6cb92" opacity=".8"/>
+</svg>

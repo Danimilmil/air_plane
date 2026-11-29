@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustração abstrata de Paris">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#392650"/><stop offset="1" stop-color="#d7a86a"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#sky)"/><circle cx="302" cy="72" r="34" fill="#fff3d6" opacity=".82"/><path d="M0 245h400v55H0z" fill="#0a1428" opacity=".35"/><path d="M205 70l-8 42-22 118h60l-22-118-8-42zM178 145h54M172 230h66M205 70l-18-20h36z" stroke="#f4f1ea" stroke-width="6" fill="none"/><circle cx="205" cy="58" r="5" fill="#e6cb92"/>
+</svg>

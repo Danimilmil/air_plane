@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ilustração abstrata de Rio de Janeiro">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#164b4b"/><stop offset="1" stop-color="#65c99c"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#sky)"/><circle cx="302" cy="72" r="34" fill="#fff3d6" opacity=".82"/><path d="M0 245h400v55H0z" fill="#0a1428" opacity=".35"/><path d="M0 230l80-95 55 58 75-110 80 95 60-55 50 62v45H0z" fill="#0a1428" opacity=".75"/><path d="M0 245q100-35 200 0t200 0v55H0z" fill="#0a1428" opacity=".9"/>
+</svg>
